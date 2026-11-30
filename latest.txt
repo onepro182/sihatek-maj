@@ -1,0 +1,4 @@
+version=0.22.14
+zip=Sihatek-patch-0.22.14.zip
+sha256=e691322c6e071fd752fe6f988ca6bb01798f320bc5a6800cb202fc506c5f999e
+sig=iLoyy4kNSpcdqfliFuFrrA+brOhNlkK2XMYSSXLRfEUUJqJ+fPdWJSrPyeAb6qcAhX1qq3FQ4BfdskF/QcnVhg==
