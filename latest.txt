@@ -1,4 +1,4 @@
-version=0.24.0
-zip=Sihatek-patch-0.24.0.zip
-sha256=e60a4b29c8788bb6b5c40a723f326e6e6dbfa9e02e82676381eff9e36c014703
-sig=e+rtjqjuXN6OgidGLytDy1nCYFtNlRVLKky3X+f/rQ9BChpmL5mmmJ669kkUf5ZvCymacREtxTUdtq93LVcnjA==
+version=0.25.0
+zip=Sihatek-patch-0.25.0.zip
+sha256=61c26f62758bd154b8f0b964e533b19cd68b59ce60df33670c96fe1608a27d36
+sig=UVYrsArUCI2ETiQtdQ9KYZ7TQmM6e+moLTD37cnVqZc8Lv2PXmyYVAusDvkKh+umQq5W96iR3poibIlRoXQMXw==
